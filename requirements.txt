@@ -1,5 +1,5 @@
 pip
 discord.py[voice]
 colorlog
-pynacl==1.2.1
+pynacl==1.6.2
 cffi --only-binary all; sys_platform == 'win32'
